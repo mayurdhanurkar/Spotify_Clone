@@ -1,0 +1,16 @@
+node_modules/
+.DS_Store
+.env
+npm-debug.log*
+.vscode/
+Thumbs.db
+
+# build artifacts
+dist/
+build/
+
+# OS files
+desktop.ini
+
+# ignore local database or secrets if any
+.sqlite

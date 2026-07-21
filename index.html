@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spotify - Web Player: Music for everyone</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="utility.css" />
+</head>
+
+<body>
+  <div class="container">
+    <div class="Top">
+      <div class="hamburger">
+        <img src="img/hamburger.svg" alt="">
+      </div>
+      <div class="nav">
+      <div class="nav-left">
+        <div class="logo">
+          <img src="img/logo.svg" alt="Logo" />
+          <img src="img/home.svg" alt="Logo" />
+        </div>
+        <div class="search-input">
+          <div class="search-icon">
+            <img src="img/search.svg" alt="Logo" />
+          </div>
+          <input type="text" placeholder="What do you want to play?" />
+          <div class="line"></div>
+          <div class="browse-icon">
+            <img src="img/browse.svg" alt="Logo" />
+          </div>
+        </div>
+      </div>
+      <div class="nav-right">
+        <div class="premium-btn"><button>Premium</button></div>
+        <div class="Support-btn"><button>Support</button></div>
+        <div class="download-btn"><button>Download</button></div>
+        <div class="line"></div>
+        <div class="install-btn"><button>
+            <img src="img/install.svg" alt="Install">Install App</button></div>
+        <div class="signup-btn"><button>Sign Up</button></div>
+        <div class="login-btn"><button>Log in</button></div>
+      </div>
+      </div>
+    </div>
+    <div class="Middle">
+      <div class="left bg-grey">
+        <div class="close">
+          <img class="invert" src="img/close.svg" alt="">
+        </div>
+        <div class="library-heading">
+          <h5>Your Library</h5>
+          <img src="img/add.svg" alt="">
+        </div>
+        <div class="songlists">
+          <ul>
+           
+          </ul>
+        </div>
+        <div class="footer-links">
+          <a href="https://www.spotify.com/in-en/legal/">Legal</a>
+          <a href="https://www.spotify.com/in-en/safetyandprivacy/">Safety &amp; Privacy Center</a>
+          <a href="https://www.spotify.com/in-en/legal/privacy-policy/">Privacy Policy</a>
+          <a href="https://www.spotify.com/in-en/legal/cookies-policy/">Cookies</a>
+          <a href="https://www.spotify.com/in-en/legal/privacy-policy/#s3">About Ads</a>
+          <a href="https://www.spotify.com/in-en/accessibility/">Accessibility</a>
+          <a href="https://www.spotify.com/legal/cookies-policy/" target="_blank" rel="noopener">Cookies</a>
+        </div>
+
+      </div>
+      <div class="right">
+        <div class="trending-heading">
+          <h3><a href="#">Trending Now</a></h3>
+          <p>Show All</p>
+        </div>
+        <div class="card-container">
+          <div class="first">
+            <div class="play-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+                <!-- Green circular background -->
+                <circle cx="32" cy="32" r="22" fill="#1ed760" />
+                <!-- Black play triangle -->
+                <path d="M 25 20 L 25 44 L 45 32 Z" fill="#000000" />
+              </svg>
+            </div>
+            <img src="img/Judassongimg.jpg" alt="Photo">
+            <h5>Judas Phonk Song</h5>
+            <span>Xlout, RVNGE, EVO</span>
+          </div>
+          <div class="first">
+            <div class="play-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+                <!-- Green circular background -->
+                <circle cx="32" cy="32" r="22" fill="#1ed760" />
+                <!-- Black play triangle -->
+                <path d="M 25 20 L 25 44 L 45 32 Z" fill="#000000" />
+              </svg>
+            </div>
+            <img src="img/Judassongimg.jpg" alt="Photo">
+            <h5>Judas Phonk Song</h5>
+            <span>Xlout, RVNGE, EVO</span>
+          </div>
+    </div>
+        <div class="playbar">
+          <div class="seek-bar">
+            <div class="circle"></div>
+          </div>
+          <div class="above-bar">
+          <div class="song-info"></div>
+<div class="song-buttons">
+  <img id="previous" src="img/previous.svg" alt="">
+  <img id="play" src="img/play.svg" alt="">
+  <img id="next" src="img/next.svg" alt="">
+</div>
+<div class="timevol">
+  <div class="volume invert">
+    <img src="img/volume.svg" alt="Volume">
+    <div class="range">
+      <input type="range" min="0" max="100" value="50">
+    </div>
+  </div>
+  <div class="song-duration"></div>
+</div>
+</div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
